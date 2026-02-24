@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  body {
+    display: flex;
+    min-height: 100vh;
+    background: #f4f6f9;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    width: 220px;
+    background: #3f51b5;
+    color: white;
+    padding: 20px;
+  }
+  
+  .sidebar h2 {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .sidebar a {
+    display: block;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+    margin: 6px 0;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .sidebar a:hover {
+    background: #2c387e;
+  }
+  
+  /* Main */
+  .main {
+    flex: 1;
+  }
+  
+  /* Topbar */
+  .topbar {
+    background: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* Content */
+  .content {
+    display: none;
+    padding: 20px;
+  }
+  
+  .content.active {
+    display: block;
+  }
+  
+  /* Cards */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 20px;
+  }
+  
+  .card {
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+  }
+  
+  .green { background: #4caf50; }
+  .orange { background: #ff9800; }
+  .blue { background: #2196f3; }
+  .red { background: #f44336; }
+  
+  /* Lists */
+  .list {
+    list-style: none;
+  }
+  
+  .list li {
+    background: white;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  /* Profile */
+  .profile {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 300px;
+    text-align: center;
+  }
+  
+  .profile img {
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .sidebar {
+      display: none;
+    }
+  }
+  

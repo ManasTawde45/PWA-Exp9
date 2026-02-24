@@ -1,0 +1,24 @@
+{
+    "id": "/index.html",
+    "name": "College App",
+    "short_name": "Clgapp",
+    "start_url": "index.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#FFE902",
+    "theme_color": "#FFE902",
+    "orientation": "portrait",
+    "icons": [
+      {
+        "src": "72.png",
+        "sizes": "72x72",
+        "type": "image/png"
+      },
+      {
+        "src": "144.png",
+        "sizes": "144x144",
+        "type": "image/png"
+      }
+    ]
+  }
+  
